@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./user.css">
+  </head>
+  <body>
+    <div class="dashboard">
+      <div class="sidebar">
+        <div>
+          <div class="menu-title">ElectroMart</div>
+          <a href="./index.html"> <div class="menu-item">Dashboard</div></a>
+          <a href="./user.html"><div class="menu-item active">Users</div></a>
+         <a href="./product.html"> <div class="menu-item">Products</div></a>
+          <a href="./order.html"><div class="menu-item">Orders</div></a>
+          <a href="./setting.html"><div class="menu-item">Settings</div></a>
+        </div>
+        <div class="logout">Logout</div>
+      </div>
+      <div class="header">
+        <div class="logo">ElectroMart</div>
+        <div class="profile">
+          <span>Welcome Admin</span>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4YreOWfDX3kK-QLAbAL4ufCPc84ol2MA8Xg&s"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="main">
+        <div class="content">
+          <div class="content-title">Users Table</div>
+          <table class="user-table">
+              <thead>
+                <tr>
+                  <th>S.NO</th>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Status</th>
+                  <th>Image</th>
+                </tr>
+            </thead>
+            <tbody id="page1" class="table-page">
+                <tr>
+                    <td>1</td>
+                    <td>Ali</td>
+                    <td>ali@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+
+                  <tr>
+                    <td>2</td>
+                    <td>Ahmed</td>
+                    <td>ahmed@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Ahmer</td>
+                    <td>ahmer@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>4</td>
+                    <td>Rafay</td>
+                    <td>rafay@gmail.com</td>
+                    <td class="inactive-status">InActive</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>5</td>
+                    <td>Mahad</td>
+                    <td>mahad@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+            </tbody>
+
+              <tbody id="page2" class="table-page">
+                <tr>
+                    <td>6</td>
+                    <td>Furqan</td>
+                    <td>furqan@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+
+                  <tr>
+                    <td>7</td>
+                    <td>Salman</td>
+                    <td>salman@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>8</td>
+                    <td>Saim</td>
+                    <td>saim@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>9</td>
+                    <td>Usman</td>
+                    <td>usman@gmail.com</td>
+                    <td class="inactive-status">InActive</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>10</td>
+                    <td>Abrar</td>
+                    <td>abrar@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+            </tbody>
+
+              <tbody id="page3" class="table-page">
+                <tr>
+                    <td>11</td>
+                    <td>Farhan</td>
+                    <td>farhan@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+
+                  <tr>
+                    <td>12</td>
+                    <td>Naseem</td>
+                    <td>naseem@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>13</td>
+                    <td>Nafay</td>
+                    <td>nafay@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>14</td>
+                    <td>Abdullah</td>
+                    <td>abdullah@gmail.com</td>
+                    <td class="inactive-status">InActive</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+                  <tr>
+                    <td>15</td>
+                    <td>Saboor Ali</td>
+                    <td>saboorali@gmail.com</td>
+                    <td class="active-status">Active</td>
+                    <td>
+                        <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-user-profile-avatar-png-image_10211467.png" alt="">
+                    </td>
+                </tr>
+            </tbody>
+          </table>
+          <div class="pagination">
+            <a href="#page1">1</a>
+            <a href="#page2">2</a>
+            <a href="#page3">3</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
